@@ -1,4 +1,4 @@
-(Home)[Home]
+[Home](Home)
 
-1. (Acerca de)[About]
-2. (Información)[Contact]
+1. [Acerca de](About)
+2. [Contacto](Contact)
