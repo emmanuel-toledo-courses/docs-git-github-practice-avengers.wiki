@@ -4,4 +4,4 @@ Esta es una pantalla de ejemplo :3
 
 ### Para mayor información
 
-Escriba aquí
+[Escríbame aquí](Contact)
